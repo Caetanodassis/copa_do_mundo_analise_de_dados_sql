@@ -451,7 +451,4 @@ GROUP BY
 
 ---
 
-
----
-
 *Análise realizada com SQLite sobre o dataset `world_cup_matches.csv` contendo 900 partidas históricas da Copa do Mundo.*
